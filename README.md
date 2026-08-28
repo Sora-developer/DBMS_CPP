@@ -278,4 +278,3 @@ The `.schema` and `.data` files are plain text and can be inspected or version-c
 - `JOIN` supports exactly two tables, one equi-join `ON` condition, and requires the `ON` clause to be qualified (no table aliases)
 - Indexes accelerate single-table equality lookups only — not `JOIN` keys, not `DELETE`/`UPDATE` matching (those already need a full pass to rewrite the file)
 - `INDEX` auto-increment is computed as `max(existing values) + 1` on each insert — not a persisted counter, so IDs are unique among current rows but not guaranteed to never be reused after heavy deletes followed by table recreation
-- Table names are used directly as file names, so they must be valid filenames
